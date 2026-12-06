@@ -56,7 +56,7 @@ Execute the program using the runserver command.
 
 
 
-```
+```html
 
 <!DOCTYPE html>
 
