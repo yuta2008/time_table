@@ -1,4 +1,4 @@
-# Ex04 Time Table
+# Ex04 Slot Time Table
 # Date:
 # AIM
 To write a html webpage page to display your slot timetable.
