@@ -218,6 +218,7 @@ header p {
 ```
 # OUTPUT
 
-![Student Slot Timetable](output.png)
+<img width="1535" height="694" alt="image4" src="https://github.com/user-attachments/assets/115dee7d-b200-4714-b6f2-7239adedfca8" />
+
 # RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
